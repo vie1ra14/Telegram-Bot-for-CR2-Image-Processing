@@ -59,7 +59,7 @@ This is especially useful for workflows involving large RAW image collections, a
 5. Start bot
     
     ```sh
-    python -m main.py
+    python main.py
     ```
 
 ## Usage
